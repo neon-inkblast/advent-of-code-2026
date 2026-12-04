@@ -3,8 +3,23 @@ import { part1 } from "./part_1.js";
 
 describe("day 02 - part 1", () => {
   test("calculates the right answer!", () => {
-    const input = ["1", "2", "3"];
+    const input = ["obbvb"];
     const result = part1(input);
-    expect(result).toBe("1");
+    expect(result).toBe(16);
+  });
+  test("calculates the right answer!", () => {
+    const input = ["roygbv"];
+    const result = part1(input);
+    expect(result).toBe(11);
+  });
+  test("calculates the right answer!", () => {
+    const input = ["vbgyor"];
+    const result = part1(input);
+    expect(result).toBe(30);
+  });
+  test("calculates the right answer!", () => {
+    const input = ["vvvvvv"];
+    const result = part1(input);
+    expect(result).toBe(35);
   });
 });

@@ -10,6 +10,7 @@
     "watch": "nodemon ./src/index.ts",
     "build": "tsc",
     "test": "vitest",
+    "test:debug": "vitest --inspect-brk --no-file-parallelism",
     "scoreboard": "tsx ./src/utils/scoreboard/scoreboard.ts",
     "generate": "tsx ./src/template/generateYear.ts"
   },
@@ -34,7 +35,7 @@
   "homepage": "https://github.com/neon-inkblast/AdventOfCode-TS#readme",
   "devDependencies": {
     "@types/color-convert": "^2.0.4",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.14",
     "@types/yargs": "^17.0.33",
     "nodemon": "^3.1.7",
     "prettier": "^3.4.1",

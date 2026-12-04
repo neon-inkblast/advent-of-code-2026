@@ -3,8 +3,18 @@ import { part2 } from "./part_2.js";
 
 describe("day 02 - part 2", () => {
   test("solves the puzzle!", () => {
-    const input = ["1", "2", "3"];
+    const input = ["vrvbvg"];
     const result = part2(input);
-    expect(result).toBe("1");
+    expect(result).toBe(33);
+  });
+  test("solves the puzzle!", () => {
+    const input = ["groovyyoyo"];
+    const result = part2(input);
+    expect(result).toBe(55);
+  });
+  test("solves the puzzle!", () => {
+    const input = ["roygbvroygbvroygbv"];
+    const result = part2(input);
+    expect(result).toBe(103);
   });
 });
